@@ -1,0 +1,56 @@
+# Node dependencies
+node_modules/
+package-lock.json
+
+# Playwright test artifacts
+test-results/
+playwright-report/
+blob-report/
+html-report/
+report/
+screenshots/
+videos/
+trace.zip
+*.zip
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# TypeScript build output
+dist/
+out/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sw?
+*.swo
+
+# Coverage reports
+coverage/
+lcov-report/
+
+# Temporary files
+tmp/
+temp/
+
+# Playwright storage state (if used)
+storageState.json
+
+# Allure
+allure-results/
+allure-report/
