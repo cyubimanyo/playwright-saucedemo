@@ -5,6 +5,7 @@ import { LoginData } from '../data/login.data';
 
 test.describe('SauceDemo Login Tests', () => {
 
+  // # 1
   test('should login successfully with valid credentials', async ({ page }) => {
     const loginPage = new LoginPage(page);
     
@@ -16,7 +17,7 @@ test.describe('SauceDemo Login Tests', () => {
 
     await allure.step('Perform login', async () => {
       await loginPage.login(LoginData.validUser.username, LoginData.validUser.password);
-      await allure.attachment('After login', await page.screenshot(), 'image/png');
+      await allure.attachment('After Login', await page.screenshot(), 'image/png');
     });
 
     await allure.step('Verify login success', async () => {
@@ -25,7 +26,8 @@ test.describe('SauceDemo Login Tests', () => {
     });
   });
 
-  test.only('should login failed with invalid credentials', async ({ page }) => {
+  // # 2
+  test('should login failed with invalid credentials', async ({ page }) => {
     const loginPage = new LoginPage(page);
 
     await allure.step('Open Login Page', async () => {

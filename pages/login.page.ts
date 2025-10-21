@@ -19,7 +19,7 @@ export class LoginPage {
     }));
     await this.page.setViewportSize({ width: screen.width, height: screen.height });
 
-    await this.page.waitForTimeout(1000); // small delay
+    await this.page.waitForTimeout(1000); 
     await this.page.screenshot({ path: 'screenshots/login_page_loaded.png' });
   }
 
@@ -27,7 +27,7 @@ export class LoginPage {
   async login(username: string, password: string) {
     await this.page.waitForSelector(LoginLocator.usernameInput);
     await this.page.locator(LoginLocator.usernameInput).fill(username);
-    await this.page.waitForTimeout(300); // delay biar realistis
+    await this.page.waitForTimeout(300); 
 
     await this.page.locator(LoginLocator.passwordInput).fill(password);
     await this.page.waitForTimeout(300);
